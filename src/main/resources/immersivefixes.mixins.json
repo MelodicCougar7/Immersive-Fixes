@@ -7,6 +7,8 @@
   "refmap": "immersivefixes.refmap.json",
   "mixins": [
     "client.render.PolygonSplitMixin",
+    "common.ArcFurnaceLogicMixin",
+    "common.ArcFurnaceLogicStateMixin",
     "common.ArcFurnaceRecipeMixin",
     "common.AssemblerLogicMixin",
     "common.BlastFurnacePreheaterBlockEntityMixin",
