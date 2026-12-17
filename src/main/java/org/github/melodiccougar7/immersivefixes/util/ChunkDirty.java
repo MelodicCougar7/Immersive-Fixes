@@ -72,6 +72,13 @@ public final class ChunkDirty {
         void immersiveFixes$setDirtyTick(long tick);
     }
 
+    public record MasterDirty(BlockEntity be) implements Runnable {
+        @Override
+        public void run() {
+            be.setChanged();
+        }
+    }
+
     private record DirtyEnergyStorage(IEnergyStorage base, BlockEntity be) implements IEnergyStorage {
         @Override
         public int receiveEnergy(int maxReceive, boolean simulate) {
